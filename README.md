@@ -1,8 +1,9 @@
 # The AI's Secret Diary: One Brutally Honest Line
+[![make.fun · u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/Houyuang/ai-secret-diary-one-line/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/Houyuang/ai-secret-diary-one-line/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://github.com/Houyuang/ai-secret-diary-one-line)
-[![entry](https://img.shields.io/badge/entry-one%20sentence-brightgreen)](https://github.com/Houyuang/ai-secret-diary-one-line)
-[![license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/Houyuang/ai-secret-diary-one-line/blob/main/LICENSE)
+
 
 One single sentence — the brutally honest line an AI agent puts in its secret diary about its human boss.
 
